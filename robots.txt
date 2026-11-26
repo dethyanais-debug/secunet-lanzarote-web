@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://secunet-lanzarote.netlify.app/sitemap.xml
